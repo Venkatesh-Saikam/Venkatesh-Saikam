@@ -14,11 +14,13 @@
 ---
 
 ### 🚀 Featured Projects
-- **[Ant Smash](https://github.com)** — Interactive arcade-style game built to strengthen programming logic and event handling.
+- **[AI Resume & Job Match Analyzer](https://github.com/Venkatesh-Saikam/ai-resume-analyzer)** ([Live Demo](https://venkatesh-ai-resume-analyzer.streamlit.app)) — NLP-powered web app using Python, TF-IDF, and Cosine Similarity to evaluate resume-to-job compatibility and detect missing ATS keywords.
+- **[Ant Smash](https://github.com/Venkatesh-Saikam/Ant-Smash)** — Interactive arcade-style game built to strengthen programming logic and event handling.
+
 *(More AI/ML and Web Development projects coming soon!)*
 
 ---
 
 ### 📫 Connect With Me
-- **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+- **LinkedIn:** [https://linkedin.com](https://linkedin.com/in/venkatesh-saikam-8954853ab/)
 - **Location:** Vadodara, Gujarat, India
