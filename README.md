@@ -1,16 +1,24 @@
-## Hi there 👋
+ # Hi there, I'm Venkatesh Saikam 👋
 
-<!--
-**Venkatesh-Saikam/Venkatesh-Saikam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **B.Tech CSE (AI & ML) Student** at Parul Institute of Engineering & Technology  
+💡 Exploring **Artificial Intelligence, Machine Learning, and Web Development**  
+🌍 Actively seeking **International Internships & Software Engineering Roles**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Core Skills
+- **Languages:** Python, C++, JavaScript, SQL, HTML5, CSS3
+- **Focus Areas:** Artificial Intelligence & Machine Learning, Web Development, Data Structures & Algorithms (DSA)
+- **Tools & Platforms:** Git, GitHub, VS Code
+
+---
+
+### 🚀 Featured Projects
+- **[Ant Smash](https://github.com)** — Interactive arcade-style game built to strengthen programming logic and event handling.
+*(More AI/ML and Web Development projects coming soon!)*
+
+---
+
+### 📫 Connect With Me
+- **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+- **Location:** Vadodara, Gujarat, India
